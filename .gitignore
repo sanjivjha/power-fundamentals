@@ -5,3 +5,5 @@ data/
 !data/README.md
 .DS_Store
 .venv/
+.env
+.env.*
