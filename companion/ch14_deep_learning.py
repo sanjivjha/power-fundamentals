@@ -517,13 +517,14 @@ def section6():
     edgec = [ACCENT if b == top else DARK for b in G.nodes()]
     lw = [2.0 if b == top else 0.8 for b in G.nodes()]
     nx.draw_networkx_nodes(G, pos, ax=ax, node_size=sizes, node_color=colors, edgecolors=edgec, linewidths=lw)
-    nx.draw_networkx_labels(G, pos, ax=ax, font_size=7, font_color="black")
+    nx.draw_networkx_labels(G, pos, ax=ax, font_size=8, font_color="black")
     ax.set_axis_off()
     ax.margins(0.06)
+    fig.set_layout_engine("none"); ax.set_position([0.02, 0.15, 0.96, 0.83])   # room for the note below
     fig.text(0.01, 0.0, f"Node area = reactance-weighted betweenness; fill = Louvain community "
-            f"({len(comms)} communities, modularity {Q:.2f});\nthick edges = double circuits; dashed = bridge; "
+            f"({len(comms)} communities,\nmodularity {Q:.2f}); thick edges = double circuits; dashed = bridge;\n"
             f"red outline = bus {top}, highest betweenness ({bx[top]:.2f})",
-            fontsize=7, color=GRAY1, va="bottom")
+            fontsize=8.4, color=DARK, va="bottom")
     print("saved", save(fig, "fig_14_03", 14))
     return G
 

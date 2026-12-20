@@ -1,4 +1,4 @@
-"""Companion script for Chapter 2, Machines, lines and networks (Power Fundamentals).
+"""Companion script for Chapter 2, Machines, lines, and networks (Power Fundamentals).
 
 Every number quoted in the chapter's worked examples is computed here, and every figure in
 images/ch02/ is drawn here. Run from the repository root:
@@ -548,9 +548,9 @@ def figures(machine_res, cap, line_res, pu_rows, pu_out, cases, err):
     bus_x = [1.3, 3.5, 6.6, 8.6]
     for i, bx in enumerate(bus_x):
         ax.plot([bx, bx], [y0 - 0.55, y0 + 0.55], color=K["dark"], lw=3, ls="-")
-        ax.text(bx, y0 + 0.75, f"Bus {i + 1}", ha="center", fontsize=7, color=K["dark"])
+        ax.text(bx, y0 + 0.75, f"Bus {i + 1}", ha="center", fontsize=8.4, color=K["dark"])
     ax.add_patch(Circle((0.45, y0), 0.30, fill=False, color=K["dark"], lw=1.2))
-    ax.text(0.45, y0, "G", ha="center", va="center", fontsize=8, color=K["dark"])
+    ax.text(0.45, y0, "G", ha="center", va="center", fontsize=8.4, color=K["dark"])
     ax.plot([0.77, 1.3], [y0, y0], color=K["dark"], lw=1, ls="-")
 
     def xfmr(xa, xb):
@@ -564,8 +564,8 @@ def figures(machine_res, cap, line_res, pu_rows, pu_out, cases, err):
     ax.plot([3.5, 6.6], [y0, y0], color=K["dark"], lw=1, ls="-")
     m2 = xfmr(6.6, 8.6)
     ax.annotate("", (9.3, y0 - 0.55), (8.6, y0), arrowprops=dict(arrowstyle="-|>", color=K["dark"], lw=1))
-    ax.text(9.6, y0 - 0.65, "Load\n400 MW\nunity pf", ha="center", fontsize=7, color=K["dark"], va="top")
-    lab = lambda x, y, s, c=K["dark"]: ax.text(x, y, s, ha="center", va="top", fontsize=6.3, color=c)
+    ax.text(9.6, y0 - 0.65, "Load\n400 MW\nunity pf", ha="center", fontsize=7.4, color=K["dark"], va="top")
+    lab = lambda x, y, s, c=K["dark"]: ax.text(x, y, s, ha="center", va="top", fontsize=6.8, color=c)
     vals = {r[0]: r[3] for r in pu_rows}
     lab(0.45, y0 - 0.5, f"500 MVA, 16.5 kV\nX′ = 0.25 → {vals[chr(71) + 'enerator X' + chr(39)]:.4f}")
     lab(m1, y0 - 0.5, f"500 MVA, 15.75/400 kV\nX = 0.14 → {vals['Step-up transformer X']:.4f}")
@@ -575,12 +575,12 @@ def figures(machine_res, cap, line_res, pu_rows, pu_out, cases, err):
     V = pu_out
     for bx, key in zip(bus_x, ("V1", "V2", "V3", "V4")):
         v = V[key]
-        ax.text(bx, y0 + 1.15, f"{abs(v):.3f} pu, {np.degrees(np.angle(v)):.1f}°", ha="center", fontsize=7,
+        ax.text(bx, y0 + 1.15, f"{abs(v):.3f} pu, {np.degrees(np.angle(v)):.1f}°", ha="center", fontsize=7.4,
                 color=K["dark"])
     ax.text(0.0, 4.15, "Zone bases (100 MVA):  15.75 kV  |  400 kV  |  220 kV.  Bus voltages in pu, angles relative to bus 4.",
-            fontsize=7, color=K["dark"], va="top")
-    ax.text(0.45, y0 + 0.5, f"E′ = {abs(V['E']):.3f} pu\n{np.degrees(np.angle(V['E'])):.1f}°", ha="center",
-            fontsize=6.3, color=K["dark"], va="bottom")
+            fontsize=7.4, color=K["dark"], va="top")
+    ax.text(0.30, y0 + 0.5, f"E′ = {abs(V['E']):.3f} pu\n{np.degrees(np.angle(V['E'])):.1f}°", ha="center",
+            fontsize=6.8, color=K["dark"], va="bottom")
     save(fig, "fig_02_05", chapter=2)
 
     # Figure 2.6: sparsity of IEEE 24-bus RTS Ybus

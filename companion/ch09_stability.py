@@ -1,4 +1,4 @@
-"""Companion script for Chapter 9, Stability, frequency and voltage.
+"""Companion script for Chapter 9, Stability, frequency, and voltage.
 
 Run:  python companion/ch09_stability.py            (from the book-manuscript folder or anywhere)
 

@@ -4,11 +4,11 @@ Practice problems with answers for Chapters 2 and 4 to 10, moved out of the prin
 
 ## How to use this pack
 
-This instructor pack gives eight numerical problems for each of the engineering chapters: Chapter 2, *Machines, lines and networks*; Chapter 4, *Power flow*; Chapter 5, *Faults and protection*; Chapter 6, *Dispatch and unit commitment*; and Chapters 7 to 10. In each set, the first three problems apply one idea directly, the next three take several steps, and the last two ask for a design choice or a judgment. Every problem states all of its data, and all data are synthetic unless the problem says otherwise. Final answers follow the problems, with one line of method for the longer ones. The scripts `companion/appE_problems_part1.py` (Chapters 2, 4, 5, and 6) and `companion/appE_problems_part2.py` (Chapters 7 to 10) compute every answer, so you can check your own working step by step. Instructors can change the inputs in those scripts to make new versions of each problem.
+This instructor pack gives eight numerical problems for each of the engineering chapters: Chapter 2, *Machines, lines, and networks*; Chapter 4, *Power flow*; Chapter 5, *Faults and protection*; Chapter 6, *Dispatch and unit commitment*; and Chapters 7 to 10. In each set, the first three problems apply one idea directly, the next three take several steps, and the last two ask for a design choice or a judgment. Every problem states all of its data, and all data are synthetic unless the problem says otherwise. Final answers follow the problems, with one line of method for the longer ones. The scripts `companion/appE_problems_part1.py` (Chapters 2, 4, 5, and 6) and `companion/appE_problems_part2.py` (Chapters 7 to 10) compute every answer, so you can check your own working step by step. Instructors can change the inputs in those scripts to make new versions of each problem.
 
 ## Chapter 2 problems
 
-These eight problems go with Chapter 2, *Machines, lines and networks*. Problems E.2.1 to E.2.3 are direct, E.2.4 to E.2.6 take several steps, and E.2.7 and E.2.8 are harder. The system frequency is 50 Hz and the data are illustrative.
+These eight problems go with Chapter 2, *Machines, lines, and networks*. Problems E.2.1 to E.2.3 are direct, E.2.4 to E.2.6 take several steps, and E.2.7 and E.2.8 are harder. The system frequency is 50 Hz and the data are illustrative.
 
 **E.2.1** A 247 MVA, 15.75 kV generator has a transient reactance X′d of 0.27 pu on its own rating. A study places it in a zone whose bases are 100 MVA and 16.5 kV. Find (a) X′d on the zone bases, (b) the base impedance and base current of the zone, and (c) X′d in ohms.
 
@@ -138,7 +138,7 @@ These problems draw on Chapter 8, *Adequacy and planning*. Unit outages are inde
 
 ## Chapter 9 problems
 
-These problems draw on Chapter 9, *Stability, frequency and voltage*. Machine quantities are in per unit on the machine rating, and system frequency quantities are in per unit on the synchronous capacity online after the trip.
+These problems draw on Chapter 9, *Stability, frequency, and voltage*. Machine quantities are in per unit on the machine rating, and system frequency quantities are in per unit on the synchronous capacity online after the trip.
 
 **E.9.1** A 660 MW unit trips on a 50 Hz regional grid. After the trip, 42,000 MW of synchronous generation is online with a system inertia constant of 4.2 s. (a) Calculate the kinetic energy stored in the online machines. (b) Calculate the initial RoCoF. (c) If frequency kept falling at that rate, find how long it would take to reach the first automatic under-frequency load shedding (AUFLS) stage at 49.4 Hz.
 
