@@ -684,8 +684,8 @@ def fig_fail(fail):
         ax.plot(tt, np.degrees(dd), color=C["gray2"], lw=3.0, label="Reference")
         for key, col, ls in zip(keys, [C["accent"], C["dark"]], ["-", "--"]):
             best, net2, tt, dd = fail[key]
-            lab = f"Equal weights, {best[1]:.2f} deg" if key[3] == 1.0 else f"Initial state x100, {best[1]:.2f} deg"
-            if key[1] == 40: lab = f"Wider net, x100, {best[1]:.2f} deg"
+            lab = f"Equal weights, {best[1]:.2f} deg" if key[3] == 1.0 else f"Initial state ×100, {best[1]:.2f} deg"
+            if key[1] == 40: lab = f"Wider net, ×100, {best[1]:.2f} deg"
             ax.plot(tt, np.degrees(net2.forward(best[3], tt)[0]), color=col, linestyle=ls, lw=1.1, label=lab)
         ax.set_title(title, fontsize=8)
         ax.set_xlabel("Time after line trip (s)")

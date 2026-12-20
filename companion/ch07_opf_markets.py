@@ -699,6 +699,6 @@ if MAKE_FIGS:
     for i, v in enumerate(vals):
         a2.text(i, v + 1.5, f"{v:.1f}%", ha="center", fontsize=7)
     a2.set_ylabel("Test cases violating balance or a limit (%)"); a2.set_ylim(0, 105)
-    a2.set_title("Balance or limit violations (tolerance 0.1 MW)")
+    a2.set_title("Violations (tolerance 0.1 MW)")
     save(fig, "fig_07_06", chapter=7)
     print("\nFigures written to images/ch07/")
