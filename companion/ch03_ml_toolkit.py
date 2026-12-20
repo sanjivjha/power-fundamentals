@@ -528,7 +528,7 @@ def mlp_demo(df, results):
     """A2b. A first neural network: an MLP as one more regressor on the same forecast task.
 
     Same one-hot features, split, and test year as the linear models in A2. Inputs and target
-    are standardized on the training years only. The result is printed, not added to Table 3.3.
+    are standardized on the training years only. The result is printed, not added to Table 3.4.
     """
     header("A2b. A first neural network (MLP) on the load forecast")
     X = build_features(df, "temp_fc")
